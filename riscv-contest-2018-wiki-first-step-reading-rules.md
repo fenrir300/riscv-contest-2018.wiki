@@ -17,6 +17,6 @@ ANd what is this answer:How is performance measured?
 
 Short answer: we will be measuring performance in absolute DMIPS. We will expand on this point in the coming days.
 
-exuse me we have no time for this we have to date 31.october and what we get as aswer for importend question like this"We will expand on this point in coming days." whaaaaaaaaaaaaaat becaus we have less 4 weeks and in the ruls is said that the performens is mesurd in trieston.
+exuse me we have no time for this we have to date 31.october and what we get as aswer for importend question like this"We will expand on this point in coming days." whaaaaaaaaaaaaaat becaus we have less 4 weeks and in the ruls is said that the performens is mesurd in dhriston.
 
 I thing this enough for explaining things from RISC-V SoftCPU Contest web site.
