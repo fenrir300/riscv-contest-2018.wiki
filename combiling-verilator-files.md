@@ -12,3 +12,6 @@ to compile files from verilator to c
 next sripts to compile c to .exe
 
 `gcc -I .\obj_dir -I c:\tools\verilator\include testbench.cc`
+
+dam error becaus it don't know what gxx but itsc++ compiler 
+problem solvt ading at end -lstdc++ comand no erro ani mor
