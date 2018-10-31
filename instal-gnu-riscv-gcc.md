@@ -1,0 +1,1 @@
+using micro fpga long step by step guid to get GNU mcu eclips RISC-V Embedded gcc websid kliking on the first hyper link. after that choosing gnu-mcu-eclipse-riscv-none-gcc-8.1.0-2-20181019-0952-win64.zip donwload it and unpack it
